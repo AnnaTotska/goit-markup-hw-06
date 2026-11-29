@@ -30,7 +30,7 @@
 @media screen and (min-width: 768px) {
   .header {
     display: flex;
-    padding: 0 16px;
+    /*padding: 0 16px;*/
     align-items: center;
   }
   .mobile-menu-button {
@@ -87,12 +87,13 @@
   }
   .address-header {
     display: flex;
+    margin-left: auto;
   }
   .address-list {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    margin-left: 129px;
+    /*margin-left: 129px;*/
   }
   .address-item {
     font-style: normal;
@@ -111,7 +112,7 @@
 }
 @media screen and (min-width: 1158px) {
   .header {
-    padding: 0 15px;
+    /*padding: 0 15px;*/
     background: #fff;
     display: flex;
     align-items: center;
