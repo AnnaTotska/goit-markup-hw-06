@@ -1,14 +1,12 @@
 @media screen and (max-width: 767px) {
-  .header {
-    padding: 16px;
-  }
-  .mobile-menu {
+  .mobile-menu-button {
     display: flex;
     align-items: center;
     justify-content: center;
     margin-left: auto;
     padding: 0;
     border: none;
+    background-color: transparent;
   }
   .logo-header {
     font-family: "Raleway", sans-serif;
@@ -19,6 +17,7 @@
     text-transform: uppercase;
     color: #2e2f42;
     text-decoration: none;
+    padding: 16px 0;
   }
   .nav-header {
     display: none;
@@ -34,7 +33,7 @@
     padding: 0 16px;
     align-items: center;
   }
-  .mobile-menu {
+  .mobile-menu-button {
     display: none;
   }
   .logo-header {
@@ -181,7 +180,6 @@
     justify-content: flex-end;
     flex-direction: row;
     gap: 40px;
-    margin-left: 340px;
   }
   .address-item {
     font-style: normal;
